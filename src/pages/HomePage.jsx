@@ -77,7 +77,7 @@ export default function HomePage() {
       {/* ============================================================ */}
       {/*  HERO                                                        */}
       {/* ============================================================ */}
-      <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-screen sm:min-h-[80vh] flex items-end sm:items-center justify-center overflow-hidden">
         {/* Sailboat hero background image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -93,9 +93,9 @@ export default function HomePage() {
           </svg>
         </div>
 
-        <div className="relative z-10 max-w-4xl mx-auto px-6 pt-8 pb-16 text-center">
+        <div className="relative z-10 max-w-4xl mx-auto px-6 pt-8 pb-36 sm:pb-16 text-center">
           <Reveal>
-            <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-5 py-2 mb-6 border border-white/20">
+            <div className="hidden sm:inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-5 py-2 mb-6 border border-white/20">
               <Sun className="w-4 h-4 text-sand-400" />
               <span className="text-white/90 text-sm font-medium">
                 South Florida's Premier Tradeline Provider
