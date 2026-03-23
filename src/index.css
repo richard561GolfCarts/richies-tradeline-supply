@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  /* Florida-Inspired Color Palette */
+  --color-ocean-50: #e6f7f9;
+  --color-ocean-100: #b3e8ef;
+  --color-ocean-200: #80d9e5;
+  --color-ocean-300: #4dcadb;
+  --color-ocean-400: #26bfd4;
+  --color-ocean-500: #0097a7;
+  --color-ocean-600: #007b89;
+  --color-ocean-700: #005f6b;
+  --color-ocean-800: #00434d;
+  --color-ocean-900: #002730;
+
+  --color-sunset-50: #fff4ed;
+  --color-sunset-100: #ffe0cc;
+  --color-sunset-200: #ffcbaa;
+  --color-sunset-300: #ffb088;
+  --color-sunset-400: #ff8c55;
+  --color-sunset-500: #ff6b2b;
+  --color-sunset-600: #e55a1f;
+  --color-sunset-700: #b84516;
+  --color-sunset-800: #8c340f;
+  --color-sunset-900: #5f2309;
+
+  --color-sand-50: #fdf9f0;
+  --color-sand-100: #f9efd4;
+  --color-sand-200: #f3e0a8;
+  --color-sand-300: #ebd07c;
+  --color-sand-400: #e3c050;
+  --color-sand-500: #d4a820;
+  --color-sand-600: #b38e1a;
+  --color-sand-700: #8a6e14;
+  --color-sand-800: #614e0e;
+  --color-sand-900: #382d08;
+
+  --color-palm-50: #eef7ed;
+  --color-palm-100: #cce8ca;
+  --color-palm-200: #a9d9a6;
+  --color-palm-300: #86ca82;
+  --color-palm-400: #63bb5e;
+  --color-palm-500: #43a047;
+  --color-palm-600: #368039;
+  --color-palm-700: #2a612b;
+  --color-palm-800: #1d411d;
+  --color-palm-900: #10210f;
+
+  --color-sky-50: #e8f4fd;
+  --color-sky-100: #bde0f9;
+  --color-sky-200: #91ccf5;
+  --color-sky-300: #66b8f0;
+  --color-sky-400: #3aa4ec;
+  --color-sky-500: #1e88e5;
+  --color-sky-600: #186db8;
+  --color-sky-700: #12528a;
+  --color-sky-800: #0c375c;
+  --color-sky-900: #061b2e;
+
+  --color-coral-50: #fef0ee;
+  --color-coral-100: #fdd5cf;
+  --color-coral-200: #fbbab0;
+  --color-coral-300: #f99f91;
+  --color-coral-400: #f78472;
+  --color-coral-500: #f56953;
+  --color-coral-600: #c45442;
+  --color-coral-700: #933f32;
+  --color-coral-800: #622a21;
+  --color-coral-900: #311511;
+
+  /* Font families */
+  --font-heading: 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #1e293b;
+    background: #ffffff;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
