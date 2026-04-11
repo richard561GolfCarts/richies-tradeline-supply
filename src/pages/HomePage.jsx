@@ -114,7 +114,7 @@ export default function HomePage() {
 
           <Reveal delay={200}>
             <p className="text-base sm:text-lg text-ocean-100 max-w-2xl mx-auto mb-8 leading-relaxed">
-              Richie's Trade Line Supply Company is South Florida's premier
+              MLP Trade Lines is South Florida's premier
               source for authorized user tradelines. We help deliver equal
               credit opportunity.
             </p>
@@ -186,8 +186,8 @@ export default function HomePage() {
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
                 For decades, access to high-quality tradelines was reserved for
                 the privileged few who could leverage personal connections to
-                improve their credit profiles. Richie's Trade Line Supply
-                Company levels the playing field, giving every American the
+                improve their credit profiles. MLP Trade Lines
+                levels the playing field, giving every American the
                 chance to build strong credit through authorized user tradelines.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed">
@@ -359,7 +359,7 @@ export default function HomePage() {
             </h2>
             <p className="text-white/90 text-lg mb-10 max-w-xl mx-auto leading-relaxed">
               Whether you're looking to buy tradelines or sell your credit
-              history, Richie's Trade Line Supply Company has you covered.
+              history, MLP Trade Lines has you covered.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

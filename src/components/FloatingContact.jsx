@@ -26,10 +26,10 @@ export default function FloatingContact() {
             </button>
             <p className="text-lg font-bold">Call Us Today!</p>
             <a
-              href="tel:+13055557424"
+              href="tel:+15617038820"
               className="mt-1 block text-2xl font-extrabold tracking-wide transition-opacity hover:opacity-90"
             >
-              305-555-RICH
+              561-703-8820
             </a>
           </div>
 

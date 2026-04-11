@@ -3,7 +3,6 @@ import Layout from './components/Layout'
 import HomePage from './pages/HomePage'
 import BuyTradelinesPage from './pages/BuyTradelinesPage'
 import SellTradelinesPage from './pages/SellTradelinesPage'
-import BrokersPage from './pages/BrokersPage'
 import CalculatorPage from './pages/CalculatorPage'
 import GuaranteesPage from './pages/GuaranteesPage'
 import AboutPage from './pages/AboutPage'
@@ -20,7 +19,6 @@ export default function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/buy-tradelines" element={<BuyTradelinesPage />} />
         <Route path="/sell-tradelines" element={<SellTradelinesPage />} />
-        <Route path="/brokers" element={<BrokersPage />} />
         <Route path="/calculator" element={<CalculatorPage />} />
         <Route path="/guarantees" element={<GuaranteesPage />} />
         <Route path="/about" element={<AboutPage />} />

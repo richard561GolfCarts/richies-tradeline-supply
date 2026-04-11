@@ -55,7 +55,7 @@ export default function GuaranteesPage() {
           </div>
 
           <p className="mb-6 text-gray-700">
-            Richie&rsquo;s Trade Line Supply Company, LLC guarantees all of the
+            MLP Trade Lines, LLC guarantees all of the
             following:
           </p>
 
@@ -83,7 +83,7 @@ export default function GuaranteesPage() {
           </div>
 
           <p className="mb-6 text-gray-700">
-            Richie&rsquo;s Trade Line Supply Company, LLC does{' '}
+            MLP Trade Lines, LLC does{' '}
             <strong>NOT</strong> guarantee any of the following:
           </p>
 

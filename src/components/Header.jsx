@@ -14,7 +14,6 @@ import {
 
 const navLinks = [
   { label: 'Home', to: '/' },
-  { label: 'Brokers', to: '/brokers' },
   {
     label: 'Resources',
     children: [
@@ -82,8 +81,8 @@ export default function Header() {
             {/* Logo */}
             <Link to="/" className="flex-shrink-0 select-none">
               <span className="text-2xl font-extrabold tracking-tight lg:text-3xl">
-                <span className="text-sunset-500">Richie&rsquo;s</span>{' '}
-                <span className="text-ocean-700">Trade Line Supply</span>
+                <span className="text-sunset-500">MLP</span>{' '}
+                <span className="text-ocean-700">Trade Lines</span>
               </span>
             </Link>
 
@@ -199,8 +198,8 @@ export default function Header() {
         {/* Drawer header */}
         <div className="flex items-center justify-between border-b border-gray-100 px-5 py-4">
           <span className="text-lg font-extrabold">
-            <span className="text-sunset-500">Richie&rsquo;s</span>{' '}
-            <span className="text-ocean-700">TLS</span>
+            <span className="text-sunset-500">MLP</span>{' '}
+            <span className="text-ocean-700">TL</span>
           </span>
           <button
             onClick={() => setMobileOpen(false)}

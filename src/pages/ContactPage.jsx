@@ -53,7 +53,6 @@ const SUBJECTS = [
   'General Inquiry',
   'Buy Tradelines',
   'Sell Tradelines',
-  'Broker Partnership',
   'Billing / Payments',
   'Technical Support',
   'Other',
@@ -138,9 +137,7 @@ export default function ContactPage() {
               {/* Company name / logo text */}
               <div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-sunset-500 leading-tight">
-                  Richie's Trade Line
-                  <br />
-                  Supply Company
+                  MLP Trade Lines
                 </h2>
                 <div className="mt-1 h-1 w-24 rounded bg-gradient-to-r from-sunset-400 to-sunset-600" />
               </div>
@@ -153,9 +150,9 @@ export default function ContactPage() {
                 <div>
                   <p className="font-semibold text-gray-800">Our Office</p>
                   <p className="text-gray-600 text-sm leading-relaxed">
-                    1234 Ocean Drive, Suite 100
+                    1309 Coffeen Ave, Ste 1200
                     <br />
-                    Miami, FL 33139, U.S.A.
+                    Sheridan, WY 82801
                   </p>
                 </div>
               </div>
@@ -168,10 +165,10 @@ export default function ContactPage() {
                 <div>
                   <p className="font-semibold text-gray-800">Phone</p>
                   <a
-                    href="tel:3055557424"
+                    href="tel:5617038820"
                     className="text-ocean-600 hover:text-ocean-800 text-sm font-medium transition"
                   >
-                    305-555-RICH (305-555-7424)
+                    561-703-8820
                   </a>
                 </div>
               </div>
@@ -184,10 +181,10 @@ export default function ContactPage() {
                 <div>
                   <p className="font-semibold text-gray-800">Email</p>
                   <a
-                    href="mailto:info@richietradelines.com"
+                    href="mailto:info@mlptradelines.com"
                     className="text-ocean-600 hover:text-ocean-800 text-sm font-medium transition"
                   >
-                    info@richietradelines.com
+                    info@mlptradelines.com
                   </a>
                 </div>
               </div>
@@ -374,10 +371,10 @@ export default function ContactPage() {
               </div>
             </div>
             <a
-              href="tel:3055557424"
+              href="tel:5617038820"
               className="bg-sunset-500 hover:bg-sunset-600 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition-all duration-200 hover:shadow-xl active:scale-[0.98] whitespace-nowrap"
             >
-              305-555-RICH (7424)
+              561-703-8820
             </a>
           </div>
         </div>
@@ -392,16 +389,16 @@ export default function ContactPage() {
             {/* Map placeholder */}
             <div className="bg-gray-200 h-72 sm:h-96 flex flex-col items-center justify-center gap-4">
               <MapPin className="w-12 h-12 text-gray-400" />
-              <p className="text-gray-500 font-semibold text-lg">Miami, FL</p>
+              <p className="text-gray-500 font-semibold text-lg">Sheridan, WY</p>
               <p className="text-gray-400 text-sm">Google Maps placeholder</p>
             </div>
             {/* Directions bar */}
             <div className="bg-white px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
               <p className="text-gray-700 font-medium text-sm">
-                1234 Ocean Drive, Suite 100, Miami, FL 33139
+                1309 Coffeen Ave, Ste 1200, Sheridan, WY 82801
               </p>
               <a
-                href="https://maps.google.com/?q=1234+Ocean+Drive+Miami+FL+33139"
+                href="https://maps.google.com/?q=1309+Coffeen+Ave+Ste+1200+Sheridan+WY+82801"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-ocean-600 hover:bg-ocean-700 text-white font-semibold py-2.5 px-6 rounded-lg transition-colors duration-200 text-sm"

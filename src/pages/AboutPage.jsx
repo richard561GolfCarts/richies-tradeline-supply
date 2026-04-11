@@ -73,9 +73,8 @@ export default function AboutPage() {
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight">
               About{' '}
               <span className="bg-gradient-to-r from-sand-300 to-sunset-300 bg-clip-text text-transparent">
-                Richie's Trade Line Supply Company
+                MLP Trade Lines
               </span>
-              , LLC
             </h1>
           </Reveal>
         </div>
@@ -90,7 +89,7 @@ export default function AboutPage() {
             <p className="text-lg sm:text-xl font-extrabold text-gray-900 tracking-wide uppercase">
               The Industry's Most Trusted Source.{' '}
               <span className="text-ocean-700">
-                Richie's Trade Line Supply Co.
+                MLP Trade Lines
               </span>
             </p>
           </Reveal>
@@ -111,7 +110,7 @@ export default function AboutPage() {
                 About Us
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed max-w-3xl mx-auto">
-                Richie's Trade Line Supply Company, LLC is the leading niche
+                MLP Trade Lines, LLC is the leading niche
                 fintech platform designed exclusively for the tradeline
                 industry. Over the years we have built the highest quality
                 peer-to-peer tradeline marketplace, servicing direct-to-consumer
@@ -141,7 +140,7 @@ export default function AboutPage() {
                   </h3>
                 </div>
                 <p className="text-gray-600 text-lg leading-relaxed">
-                  Richie's Trade Line Supply Company, LLC aims to reduce
+                  MLP Trade Lines, LLC aims to reduce
                   financial inequalities and promote equal credit opportunity by
                   advocating for the rights of our clients to have access to the
                   same credit-building techniques that many others have had
@@ -161,7 +160,7 @@ export default function AboutPage() {
                   </h3>
                 </div>
                 <p className="text-gray-600 text-lg leading-relaxed">
-                  Richie's Trade Line Supply Company, LLC seeks to enlighten and
+                  MLP Trade Lines, LLC seeks to enlighten and
                   empower all Americans with financial knowledge and access to
                   resources that historically have only been available to
                   affluent members of society.
@@ -275,8 +274,8 @@ export default function AboutPage() {
               Ready to Get Started?
             </h2>
             <p className="text-ocean-100 text-lg mb-10 max-w-xl mx-auto leading-relaxed">
-              Join thousands of satisfied clients who have trusted Richie's
-              Trade Line Supply Company to help them build stronger credit
+              Join thousands of satisfied clients who have trusted MLP
+              Trade Lines to help them build stronger credit
               profiles.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -132,7 +132,7 @@ export default function LoginPage() {
           <p className="text-sky-200 text-lg max-w-lg mx-auto">
             {view === 'login'
               ? 'Access your tradeline dashboard and manage your orders.'
-              : 'Join thousands building better credit with Richie\'s.'}
+              : 'Join thousands building better credit with MLP Trade Lines.'}
           </p>
         </div>
       </section>

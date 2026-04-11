@@ -138,7 +138,7 @@ const faqCategories = [
       },
       {
         q: 'What is the difference with your tradelines?',
-        a: 'At Richie\'s Tradeline Supply, we differentiate ourselves through guaranteed posting, competitive pricing, and exceptional customer service. All of our tradelines come from carefully vetted cardholders with perfect payment histories. We also offer a money-back guarantee if a tradeline fails to post, and our expert team provides personalized guidance to help you select the right tradeline for your goals.',
+        a: 'At MLP Trade Lines, we differentiate ourselves through guaranteed posting, competitive pricing, and exceptional customer service. All of our tradelines come from carefully vetted cardholders with perfect payment histories. We also offer a money-back guarantee if a tradeline fails to post, and our expert team provides personalized guidance to help you select the right tradeline for your goals.',
       },
     ],
   },

@@ -28,8 +28,8 @@ const resources = [
 ]
 
 const socials = [
-  { icon: Phone, href: 'tel:+13055557424', label: 'Phone' },
-  { icon: Mail, href: 'mailto:info@richiestradeline.com', label: 'Email' },
+  { icon: Phone, href: 'tel:+15617038820', label: 'Phone' },
+  { icon: Mail, href: 'mailto:info@mlptradelines.com', label: 'Email' },
   { icon: Facebook, href: 'https://facebook.com', label: 'Facebook' },
   { icon: Twitter, href: 'https://x.com', label: 'X (Twitter)' },
   { icon: Instagram, href: 'https://instagram.com', label: 'Instagram' },
@@ -64,7 +64,7 @@ export default function Footer() {
             {/* Column 2: Resources */}
             <div>
               <h3 className="mb-4 text-lg font-bold text-ocean-800">
-                Richie&rsquo;s Resources
+                MLP Resources
               </h3>
               <ul className="space-y-2.5">
                 {resources.map((res) => (
@@ -89,31 +89,31 @@ export default function Footer() {
               {/* Logo */}
               <div className="mb-4">
                 <span className="text-xl font-extrabold tracking-tight">
-                  <span className="text-sunset-500">Richie&rsquo;s</span>{' '}
-                  <span className="text-ocean-700">Trade Line Supply</span>
+                  <span className="text-sunset-500">MLP</span>{' '}
+                  <span className="text-ocean-700">Trade Lines</span>
                 </span>
               </div>
 
               <address className="space-y-3 not-italic text-sm text-ocean-700">
                 <p>
-                  1234 Ocean Drive, Suite 100
+                  1309 Coffeen Ave, Ste 1200
                   <br />
-                  Miami, FL 33139
+                  Sheridan, WY 82801
                 </p>
                 <p>
                   <a
-                    href="tel:+13055557424"
+                    href="tel:+15617038820"
                     className="transition-colors hover:text-ocean-500"
                   >
-                    305-555-RICH
+                    561-703-8820
                   </a>
                 </p>
                 <p>
                   <a
-                    href="mailto:info@richiestradeline.com"
+                    href="mailto:info@mlptradelines.com"
                     className="transition-colors hover:text-ocean-500"
                   >
-                    info@richiestradeline.com
+                    info@mlptradelines.com
                   </a>
                 </p>
               </address>
@@ -144,7 +144,7 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="bg-ocean-900 px-4 py-4 sm:px-6 lg:px-8">
         <p className="text-center text-xs text-ocean-200">
-          &copy;2026 Richie&rsquo;s Trade Line Supply Company, LLC. All Rights Reserved.
+          &copy;2026 MLP Trade Lines, LLC. All Rights Reserved.
         </p>
       </div>
     </footer>
